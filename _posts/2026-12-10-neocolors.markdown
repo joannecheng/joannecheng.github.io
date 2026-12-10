@@ -5,11 +5,9 @@ date: 2026-12-10
 tags: life art
 ---
 
-# Thoughts on Caran D’Ache Neocolours II
+I’ve been trying to replace my doomscrolling habit with an art/painting habit, but the time and hassle of setting up watercolors on my work desk whenever I wanted to paint prevented me actually making anything. I wanted to make colorful doodles during breaks during the day that required little setup.
 
-I’ve been trying to replace my doomscrolling habit with an art/painting habit, but the time and hassle of setting up watercolors on my work desk whenever I wanted to paint prevented me actually making anything. I wanted something I could do during work breaks with little setup.
-
-To solve this issue, I bought 13 Neocolour II crayons from [my local art supply store](https://www.lucascreativ.be/nl/product/140/234/Caran-DAche-Neocolor-II-wateroplosbare-wax-pastel) and started experimenting with them. Neocolours II are water soluble crayons. They look like crayola crayons from my childhood, but they feel a little wax or harder oil pastels. The IIs are water-soluble, like watercolor pencils, but slightly more opaque.
+To try to solve my issue, I bought 13 Neocolour II crayons from [my local art supply store](https://www.lucascreativ.be/nl/product/140/234/Caran-DAche-Neocolor-II-wateroplosbare-wax-pastel) and started experimenting with them. Neocolours II are water soluble crayons. They look like crayola crayons from my childhood, but they feel a little wax or harder oil pastels. The IIs are water-soluble, like watercolor pencils, but slightly more opaque.
 
 ![Quick swatch on a Royal Talens Art Creations sketchbook]({{site.url}}/assets/img/art/neocolor1.jpg)
 
